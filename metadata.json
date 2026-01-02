@@ -1,0 +1,9 @@
+{
+  "name": "V-Guard Industrial Enterprise Suite",
+  "description": "A comprehensive enterprise-grade platform for V-Guard Industries, managing canteen services, real-time employee tracking, and factory safety protocols with integrated Gemini AI intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
